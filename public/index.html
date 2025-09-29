@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REST API Basics - User Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>REST API User Management</h1>
+            <p>A beginner-friendly demonstration of REST API concepts</p>
+        </header>
+
+        <section class="add-user">
+            <h2>Add New User</h2>
+            <form id="userForm">
+                <input type="text" id="name" placeholder="Name" required>
+                <input type="email" id="email" placeholder="Email" required>
+                <button type="submit">Add User</button>
+            </form>
+        </section>
+
+        <section class="user-list">
+            <h2>Users</h2>
+            <div id="usersContainer">
+            </div>
+        </section>
+
+        <section class="api-info">
+            <h2>REST API Concepts Demonstrated</h2>
+            <ul>
+                <li><strong>HTTP Methods:</strong> GET, POST, PUT, DELETE</li>
+                <li><strong>Resource Naming:</strong> /users, /users/:id</li>
+                <li><strong>Status Codes:</strong> 200, 201, 204, 400, 404</li>
+                <li><strong>Safety:</strong> Safe operations (GET) vs unsafe (POST/PUT/DELETE)</li>
+            </ul>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
